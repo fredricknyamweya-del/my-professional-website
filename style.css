@@ -344,8 +344,9 @@ h3 {
   display: grid;
   grid-template-columns: minmax(0, 1.2fr) minmax(260px, 0.8fr);
   align-items: center;
-  gap: clamp(2rem, 5vw, 5rem);
+  gap: 48px;
   min-height: min(720px, calc(100vh - 5rem));
+  padding-top: 40px;
 }
 
 .hero-panel {
@@ -440,7 +441,32 @@ h3 {
 
 .hero-highlights {
   display: grid;
-  gap: 1rem;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  grid-template-rows: auto auto;
+  gap: 14px;
+  min-width: 0;
+}
+
+.hero-highlights > * {
+  min-width: 0;
+}
+
+.hero-portrait {
+  aspect-ratio: 4 / 5;
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.hero-portrait img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 20%;
 }
 
 .hero-spotlight,
@@ -463,7 +489,11 @@ h3 {
 }
 
 .hero-spotlight {
-  padding: 1.25rem;
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+  justify-content: center;
+  padding: 20px;
 }
 
 .spotlight-label {
@@ -476,7 +506,7 @@ h3 {
   display: block;
   margin-bottom: 1rem;
   font-family: var(--font-display);
-  font-size: 1.05rem;
+  font-size: 1.15rem;
   font-weight: 700;
 }
 
@@ -510,9 +540,10 @@ h3 {
 }
 
 .hero-cards {
+  grid-column: 1 / -1;
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 0.65rem;
+  gap: 14px;
 }
 
 .hero-card {
@@ -1263,19 +1294,18 @@ body.intro-splash-open {
   transition-delay: var(--delay, 0ms);
 }
 
-@media (max-width: 900px) {
+@media (max-width: 860px) {
   .hero {
     grid-template-columns: minmax(0, 1fr);
     min-height: auto;
   }
 
   .hero-highlights {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    align-items: start;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .hero-cards {
-    grid-template-columns: minmax(0, 1fr);
+    grid-column: 1;
   }
 }
 
@@ -1380,7 +1410,12 @@ body.intro-splash-open {
   }
 
   .hero {
-    padding-top: 2.25rem;
+    padding-top: 40px;
+  }
+
+  .hero-portrait {
+    max-width: 320px;
+    justify-self: center;
   }
 
   .hero-panel h1 {
