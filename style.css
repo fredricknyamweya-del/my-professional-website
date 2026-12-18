@@ -998,7 +998,7 @@ h3 {
 .pf-title {
   margin: 0 0 10px;
   font: 700 clamp(2rem, 4.5vw, 2.8rem)/1.08 var(--font-display);
-  letter-spacing: -0.02em;
+  letter-spacing: 0;
 }
 
 .pf-lede {
