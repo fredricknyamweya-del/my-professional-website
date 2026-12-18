@@ -442,13 +442,12 @@ h3 {
 
 .about-portrait {
   grid-column: 3;
-  grid-row: 1;
+  grid-row: 1 / span 2;
+  align-self: stretch;
   width: 100%;
-  aspect-ratio: 4 / 5;
+  min-height: 0;
   margin: 0;
   overflow: hidden;
-  -webkit-mask-image: linear-gradient(#000 82%, transparent);
-  mask-image: linear-gradient(#000 82%, transparent);
 }
 
 .about-portrait img {
@@ -457,13 +456,6 @@ h3 {
   height: 100%;
   object-fit: cover;
   object-position: 32% top;
-  filter: grayscale(1) contrast(1.1) brightness(1.03);
-  mix-blend-mode: multiply;
-}
-
-:root[data-theme="dark"] .about-portrait img {
-  filter: grayscale(1) contrast(1.1) brightness(0.8);
-  mix-blend-mode: normal;
 }
 
 .about-section .hero-text {
@@ -1770,8 +1762,6 @@ body.intro-splash-open {
     aspect-ratio: auto;
     width: 100%;
     margin: 0;
-    -webkit-mask-image: linear-gradient(to bottom, #000 40%, transparent 75%);
-    mask-image: linear-gradient(to bottom, #000 40%, transparent 75%);
   }
 
   .about-portrait img {
