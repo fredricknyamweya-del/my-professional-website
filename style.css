@@ -563,7 +563,7 @@ h3 {
   font-size: 28px;
 }
 
-.skills-subline {
+.about-section .skills-subline {
   margin-bottom: 1.1rem;
   color: var(--about-muted);
   font-size: 14px;
@@ -1789,6 +1789,7 @@ body.intro-splash-open {
 
   .about-section .hero-text h1 {
     margin-bottom: 20px;
+    font-size: clamp(56px, 17vw, 80px);
   }
 
   .about-section .hero-text > p {
