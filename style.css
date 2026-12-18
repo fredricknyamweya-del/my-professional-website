@@ -439,6 +439,10 @@ h3 {
   color: var(--accent);
 }
 
+.hero .button:hover {
+  transform: none;
+}
+
 .hero-highlights {
   display: grid;
   grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
@@ -1314,18 +1318,19 @@ body.intro-splash-open {
   transition-delay: var(--delay, 0ms);
 }
 
+.hero .reveal {
+  opacity: 1;
+  visibility: visible;
+  translate: 0 0;
+  scale: 1;
+  transition: none;
+  transition-delay: 0s;
+}
+
 @media (max-width: 860px) {
   .hero {
     grid-template-columns: minmax(0, 1fr);
     min-height: auto;
-  }
-
-  .hero-highlights {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .hero-cards {
-    grid-column: 1;
   }
 }
 
