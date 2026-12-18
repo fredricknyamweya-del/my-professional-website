@@ -421,15 +421,15 @@ h3 {
 }
 
 .button.linkedin-button {
-  border-color: #0a66c2;
-  background: #0a66c2;
-  color: #ffffff;
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--accent-contrast);
 }
 
 .button.linkedin-button:hover {
-  border-color: #004182;
-  background: #004182;
-  color: #ffffff;
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--accent-contrast);
 }
 
 .button.ghost:hover,
@@ -557,6 +557,27 @@ h3 {
   font-size: 0.68rem;
   font-weight: 600;
   line-height: 1.4;
+}
+
+@media (min-width: 861px) and (max-width: 1000px) {
+  .hero {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  }
+
+  .hero-tags {
+    gap: 0.25rem;
+  }
+
+  .hero-tags span {
+    min-height: 20px;
+    padding: 0.05rem 0.3rem;
+    font-size: 0.7rem;
+  }
+
+  .hero-spotlight > strong {
+    margin-bottom: 0.45rem;
+    line-height: 1.25;
+  }
 }
 
 .section-header {
