@@ -489,11 +489,12 @@ h3 {
   line-height: 1.7;
 }
 
-.about-intro p {
+.about-section .about-intro p {
   margin-bottom: 0.9rem;
+  color: var(--about-muted);
 }
 
-.about-intro strong {
+.about-section .about-intro strong {
   color: var(--about-text);
   font-weight: 700;
 }
@@ -506,7 +507,7 @@ h3 {
   list-style: none;
 }
 
-.about-list li {
+.about-section .about-list li {
   display: grid;
   grid-template-columns: 108px minmax(0, 1fr);
   gap: 12px;
@@ -519,7 +520,7 @@ h3 {
   line-height: 1.55;
 }
 
-.about-list strong {
+.about-section .about-list strong {
   color: var(--about-text);
   font-weight: 700;
 }
@@ -637,7 +638,7 @@ h3 {
   pointer-events: none;
 }
 
-.skill-bar span {
+.about-section .skill-bar span {
   display: block;
   width: 0;
   height: 100%;
@@ -654,7 +655,7 @@ h3 {
   margin-top: 2.5rem;
 }
 
-.about-signature p {
+.about-section .about-signature p {
   margin: 0 0 0.1rem;
   color: var(--about-text);
   font-family: var(--font-display);
@@ -1715,7 +1716,7 @@ body.intro-splash-open {
     transform: none;
   }
 
-  .about-section {
+  .about-section.section {
     padding: 3rem 24px 4rem;
   }
 
