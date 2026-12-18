@@ -13,13 +13,18 @@ const contactFeedback = document.getElementById('contactFeedback');
 const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
 const portfolioTabs = document.querySelectorAll('.pf-tab');
-const portfolioItems = document.querySelectorAll('.pf-featured, .pf-card');
+const portfolioItems = document.querySelectorAll('.pf-featured, .pf-card, .pf-row');
+const moreProjects = document.querySelector('.pf-more');
 portfolioTabs.forEach(tab => tab.addEventListener('click', () => {
   portfolioTabs.forEach(item => item.setAttribute('aria-pressed', String(item === tab)));
   const filter = tab.dataset.filter;
   portfolioItems.forEach(item => {
     item.hidden = !(filter === 'all' || item.dataset.category === filter);
   });
+
+  if (moreProjects) {
+    moreProjects.open = filter !== 'all' && [...moreProjects.querySelectorAll('.pf-row')].some(item => !item.hidden);
+  }
 }));
 
 function setTheme(theme) {

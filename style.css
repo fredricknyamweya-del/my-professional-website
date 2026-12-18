@@ -1182,7 +1182,7 @@ h3 {
 .pf-desc { margin: 0 0 14px; color: var(--muted); font-size: 0.93rem; line-height: 1.6; }
 .pf-card .pf-chips { margin-bottom: 0; }
 .pf-card .pf-actions { margin-top: auto; padding-top: 16px; }
-.pf-featured[hidden], .pf-card[hidden] { display: none; }
+.pf-featured[hidden], .pf-card[hidden], .pf-row[hidden] { display: none; }
 
 .pf-more { margin-top: 26px; }
 .pf-more summary { display: inline-flex; align-items: center; gap: 8px; color: var(--accent); cursor: pointer; font: 600 0.92rem var(--font-body); list-style: none; }
