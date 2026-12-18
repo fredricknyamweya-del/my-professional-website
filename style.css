@@ -410,6 +410,10 @@ h3 {
   column-gap: 22px;
 }
 
+.about-section .hero {
+  display: contents;
+}
+
 .about-rail {
   display: flex;
   grid-column: 1;
@@ -462,20 +466,39 @@ h3 {
   mix-blend-mode: normal;
 }
 
-.about-copy {
+.about-section .hero-text {
   grid-column: 4;
   grid-row: 1;
   min-width: 0;
   padding-bottom: 0.5rem;
 }
 
-.about-copy h1 {
+.about-section .hero-text h1 {
   display: grid;
   margin: 0 0 1.5rem;
   color: var(--about-text);
   font-size: clamp(56px, 8.5vw, 104px);
   line-height: 0.92;
   letter-spacing: -0.035em;
+}
+
+.about-section .hero-text > p {
+  max-width: 54ch;
+  margin: 0;
+  color: var(--about-muted);
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.about-section .hero-text > p strong {
+  color: var(--about-text);
+  font-weight: 700;
+}
+
+.about-section .more {
+  grid-column: 4;
+  grid-row: 2;
+  min-width: 0;
 }
 
 .about-title-dot {
@@ -1717,7 +1740,7 @@ body.intro-splash-open {
   }
 
   .about-section.section {
-    padding: 3rem 24px 4rem;
+    padding: 0 24px 4rem;
   }
 
   .about-main {
@@ -1725,20 +1748,57 @@ body.intro-splash-open {
     gap: 1.5rem;
   }
 
+  .about-section .hero {
+    position: relative;
+    display: block;
+    grid-column: 1;
+    grid-row: 1;
+    margin: 0 -24px;
+    overflow: hidden;
+    border-radius: 0 0 24px 24px;
+  }
+
   .about-rail {
     display: none;
   }
 
   .about-portrait {
-    grid-column: 1;
-    grid-row: 1;
+    position: absolute;
+    z-index: 0;
+    inset: 0;
+    height: 100%;
+    aspect-ratio: auto;
     width: min(100%, 420px);
-    margin-inline: auto;
+    margin: 0;
+    -webkit-mask-image: linear-gradient(to bottom, #000 40%, transparent 75%);
+    mask-image: linear-gradient(to bottom, #000 40%, transparent 75%);
   }
 
-  .about-copy {
+  .about-portrait img {
+    object-position: 50% 0;
+  }
+
+  .about-section .hero-text {
+    position: relative;
+    z-index: 1;
+    grid-column: 1;
+    grid-row: 1;
+    padding: 100vw 24px 16px;
+    text-shadow: 0 0 14px var(--about-bg);
+  }
+
+  .about-section .hero-text h1 {
+    margin-bottom: 20px;
+  }
+
+  .about-section .hero-text > p {
+    color: var(--about-text);
+  }
+
+  .about-section .more {
     grid-column: 1;
     grid-row: 2;
+    padding-top: 12px;
   }
 
   .skill-groups {
