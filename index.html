@@ -198,239 +198,99 @@
       </footer>
     </section>
 
-    <section class="section portfolio-section" id="portfolio">
-      <div class="section-header reveal reveal--scale">
-        <p class="section-eyebrow">// Projects</p>
-        <rise-text as="h2" class="reveal" text="Portfolio"></rise-text>
+    <section id="portfolio" class="section portfolio-section pf" aria-labelledby="pf-title">
+      <p class="pf-eyebrow">// Portfolio</p>
+      <h2 id="pf-title" class="pf-title">Portfolio</h2>
+      <p class="pf-lede">Client work first, then group projects and labs. Each one links to the live site or the code.</p>
+
+      <div class="pf-tabs" role="group" aria-label="Filter projects">
+        <button class="pf-tab" type="button" data-filter="all" aria-pressed="true">All</button>
+        <button class="pf-tab" type="button" data-filter="client" aria-pressed="false">Client</button>
+        <button class="pf-tab" type="button" data-filter="group" aria-pressed="false">Group</button>
+        <button class="pf-tab" type="button" data-filter="api" aria-pressed="false">APIs</button>
       </div>
-      <div class="section-header project-card project-featured reveal reveal--scale">
-        <p class="project-status">Internal business software · Gosrani Wholesalers Ltd</p>
-        <p><strong>1. Gosrani Inventory Tracker</strong><br>A web-based inventory system built for Gosrani Wholesalers Limited in Eldoret, Kenya, replacing a manual stock spreadsheet with a controlled, auditable record of every stock movement. Its AI assistant lets managers ask plain-language questions such as “What went out yesterday?” and get answers from live data.</p>
-        <ul class="project-feature-list">
-          <li>Records dated stock movements by category, approved catalogue item, size, quantity in or out, and details—helping prevent typos and duplicate product names.</li>
-          <li>Shows a review screen before saving and flags unusual entries, including very large quantities and stock going negative.</li>
-          <li>Provides staff and admin roles: staff can add entries, and saved entries are locked; only admins can edit or delete entries, manage the catalogue and users, or use the AI assistant.</li>
-          <li>Lets staff request missing products for admins to approve or reject.</li>
-          <li>Supports stock counted as bales and loose pieces, plus kilograms for raw materials.</li>
-          <li>Keeps a full audit trail showing who changed what and when.</li>
-          <li>Answers plain-language inventory questions from live data through an AI assistant restricted to read-only queries.</li>
-          <li>Includes light and dark modes in the company’s red-and-black branding.</li>
-        </ul>
-        <p>Built with a React frontend, Flask (Python) REST API, and PostgreSQL. Security and reliability features include JWT authentication in HttpOnly cookies with CSRF protection, token revocation, login lockout, HTTP caching with ETags, and an automated test suite. Designed to scale from one location to several.</p>
-        <p><strong>Role:</strong> Designed and built the full stack, from the database schema to the user interface.</p>
-        <div class="project-tags" aria-label="Technologies used">
-          <span>React</span>
-          <span>Flask</span>
-          <span>Python</span>
-          <span>PostgreSQL</span>
-          <span>JWT</span>
-          <span>AI assistant</span>
-          <span>Automated testing</span>
-        </div>
-        <a class="project-link" href="https://gosinventorytracker.onrender.com" target="_blank" rel="noopener noreferrer" aria-label="Visit Gosrani Inventory Tracker live site (opens in a new tab)">View live site</a>
-        <a class="project-link project-repo-placeholder" href="https://github.com/fredricknyamweya-del/gosrani-inventory-tracker" target="_blank" rel="noopener noreferrer" aria-label="View Gosrani Inventory Tracker on GitHub (opens in a new tab)">View project on GitHub ↗</a>
-      </div>
-      <div class="section-header project-card reveal reveal--scale">
-        <p class="project-status">In development · Due by end of <time datetime="2026-12-31">December 2026</time></p>
-        <p><strong>2. Habibi Infinity Imports: Storefront</strong><br>Luxury import and resale e-commerce storefront for East Africa, serving customers in Kenya and Tanzania, with offices in Dar es Salaam and Nairobi. The frontend uses JavaScript/JSX, React, and Vite; the backend runtime is still being defined.</p>
-        <div class="project-tags" aria-label="Technology stack">
-          <span>JavaScript / JSX</span>
-          <span>React</span>
-          <span>React DOM</span>
-          <span>Vite</span>
-          <span>React Router</span>
-          <span>Axios</span>
-          <span>Bootstrap</span>
-          <span>React Bootstrap</span>
-          <span>Tailwind CSS</span>
-          <span>Framer Motion</span>
-          <span>React Icons</span>
-          <span>React Hot Toast</span>
-          <span>Swiper</span>
-          <span>npm</span>
-        </div>
-        <a class="project-link" href="https://habibiinfinityimports.onrender.com" target="_blank" rel="noopener noreferrer" aria-label="Visit Habibi Infinity Imports live site (opens in a new tab)">View live site ↗</a>
-        <a class="project-link project-repo-placeholder" href="https://github.com/fredricknyamweya-del/Habibi-Infinity-Imports#habibi-infinity-imports-storefront" target="_blank" rel="noopener noreferrer" aria-label="View Habibi Infinity Imports repository on GitHub (opens in a new tab)">View project on GitHub ↗</a>
-      </div>
-      <div class="section-header project-card reveal reveal--scale">
-        <p class="project-status">Group project</p>
-        <p>3. <strong>FleetPesa</strong><br>Fleet remittance and vehicle management platform for owners of 10–15 boda bodas and matatus, with an owner dashboard, driver remittance entry, maintenance alerts, and shortfall tracking. My role in the seven-person group project was QA and project lead (git workflow, code review, and endpoint testing), and I contributed the login/registration revamp and shortfall detail workflow.</p>
-        <div class="project-tags" aria-label="Technologies used">
-          <span>JavaScript / JSX</span>
-          <span>React</span>
-          <span>React DOM</span>
-          <span>Vite</span>
-          <span>React Router</span>
-          <span>Axios</span>
-          <span>Bootstrap</span>
-          <span>React Bootstrap</span>
-          <span>Tailwind CSS</span>
-          <span>Framer Motion</span>
-          <span>React Icons</span>
-          <span>React Hot Toast</span>
-          <span>Swiper</span>
-          <span>npm</span>
-          <span>Flask</span>
-          <span>PostgreSQL</span>
-        </div>
-        <a class="project-link" href="https://fleet-pesa-sf8v.onrender.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit FleetPesa live site (opens in a new tab)">Visit live site</a>
-        <a class="project-link project-repo-placeholder" href="https://github.com/fredricknyamweya-del/Fleet-Pesa" target="_blank" rel="noopener noreferrer" aria-label="View FleetPesa on GitHub (opens in a new tab)">View project on GitHub ↗</a>
-      </div>
-      <div class="section-header project-card reveal reveal--scale">
-        <p class="project-status">Client project</p>
-        <p>4. <strong>Kenchi-Breeders website</strong><br>Catalogue site for a kienyeji chicken business in Kitale, with two catalogues, egg trays, pickup locations, and a WhatsApp chat button. Built from a Figma design.</p>
-        <div class="project-tags" aria-label="Technologies used">
-          <span>React (JavaScript)</span>
-          <span>Vite</span>
-          <span>HTML &amp; CSS</span>
-          <span>React Router</span>
-          <span>Lucide icons</span>
-          <span>Flask</span>
-          <span>SQLAlchemy</span>
-          <span>Flask-Migrate</span>
-          <span>Flask-JWT-Extended</span>
-          <span>Flask-CORS</span>
-          <span>SQLite (development)</span>
-          <span>PostgreSQL (production)</span>
-          <span>pytest</span>
-        </div>
-        <a class="project-link" href="https://kenchi-breeders.onrender.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit Kenchi-Breeders live site (opens in a new tab)">Visit live site</a>
-        <a class="project-link project-repo-placeholder" href="https://github.com/fredricknyamweya-del/kenchi-breeders" target="_blank" rel="noopener noreferrer" aria-label="View Kenchi-Breeders on GitHub (opens in a new tab)">View project on GitHub ↗</a>
-      </div>
-      <div class="section-header project-card reveal reveal--scale">
-        <p class="project-status">Command-line project</p>
-        <p>5. <strong>TaskMate CLI – Project Management Tool</strong><br>Built a Python-based command-line project management app that helps users manage projects, tasks, and assignments with JSON persistence and clear object-oriented structure.</p>
-        <div class="project-tags" aria-label="Technologies used">
-          <span>Python</span>
-          <span>argparse</span>
-          <span>JSON persistence</span>
-          <span>Object-oriented design</span>
-          <span>CLI</span>
-        </div>
-        <a class="project-link project-repo-placeholder" href="https://github.com/fredricknyamweya-del/phase-4-python-summative-lab2" target="_blank" rel="noopener noreferrer" aria-label="View TaskMate CLI on GitHub (opens in a new tab)">View project on GitHub ↗</a>
-      </div>
-      <div class="section-header project-card reveal reveal--scale">
-        <p class="project-status">API project</p>
-        <p>6. <strong>Inventory Management API</strong><br>Developed a Flask REST API with CRUD endpoints, barcode lookup through OpenFoodFacts, a CLI client, and automated tests. Inventory data is held in an in-memory list.</p>
-        <div class="project-tags" aria-label="Technologies used">
-          <span>Python</span>
-          <span>Flask</span>
-          <span>requests</span>
-          <span>pytest</span>
-          <span>REST API</span>
-          <span>CLI</span>
-          <span>OpenFoodFacts API</span>
-        </div>
-        <a class="project-link project-repo-placeholder" href="https://github.com/fredricknyamweya-del/phase-5-flask-summative-assessment1" target="_blank" rel="noopener noreferrer" aria-label="View Inventory Management API on GitHub (opens in a new tab)">View project on GitHub ↗</a>
-      </div>
-      <div class="section-header project-card reveal reveal--scale">
-        <p class="project-status">Summative lab</p>
-        <p>7. <strong>Expense Tracker API</strong><br>JWT-authenticated REST API with signup, login, and full expense CRUD with pagination. Users can access only their own data.</p>
-        <div class="project-tags" aria-label="Technologies used">
-          <span>Flask</span>
-          <span>SQLAlchemy</span>
-          <span>Flask-JWT-Extended</span>
-          <span>Bcrypt</span>
-          <span>SQLite</span>
-        </div>
-        <a class="project-link project-repo-placeholder" href="https://github.com/fredricknyamweya-del/flask-c10-summative-lab-sessions-and-jwt-clients" target="_blank" rel="noopener noreferrer" aria-label="View Expense Tracker API on GitHub (opens in a new tab)">View project on GitHub ↗</a>
-      </div>
-      <div class="section-header project-card reveal reveal--scale">
-        <p class="project-status">Summative lab</p>
-        <p>8. <strong>Workout Tracker API</strong><br>REST API for tracking workouts. Built with Flask, SQLAlchemy, and Marshmallow.</p>
-        <div class="project-tags" aria-label="Technologies used">
-          <span>Python 3.11</span>
-          <span>Flask</span>
-          <span>Flask-SQLAlchemy</span>
-          <span>Flask-Migrate</span>
-          <span>Marshmallow</span>
-          <span>Werkzeug</span>
-          <span>SQLite</span>
-          <span>Pipenv</span>
-        </div>
-        <a class="project-link project-repo-placeholder" href="https://github.com/fredricknyamweya-del/workout-tracker-api" target="_blank" rel="noopener noreferrer" aria-label="View Workout Tracker API on GitHub (opens in a new tab)">View project on GitHub ↗</a>
-      </div>
-      <div class="section-header project-card reveal reveal--scale">
-        <p class="project-status">Group project</p>
-        <p>9. <strong>Logistics Shipment Tracking Schema</strong><br>Group project redesigning an 11-table relational schema including Payments, Shipments, Packages, and a many-to-many join table. My contribution was proposing the Payments table and working out the Shipment-to-Package relationship.</p>
-        <div class="project-tags" aria-label="Technologies and methods used">
-          <span>Relational Database Design</span>
-          <span>ERD / Schema Modeling</span>
-          <span>SQL</span>
-          <span>Git &amp; GitHub</span>
-        </div>
-        <a class="project-link project-repo-placeholder" href="https://github.com/fredricknyamweya-del/Tomashi-Logistics-/tree/main" target="_blank" rel="noopener noreferrer" aria-label="View Logistics Shipment Tracking Schema on GitHub (opens in a new tab)">View project on GitHub ↗</a>
-      </div>
-      <div class="section-header project-card reveal reveal--scale">
-        <p class="project-status">Backend summative lab</p>
-        <p>10. <strong>Building a Front-to-Back Event Catalog</strong><br>Connected a static event-catalog frontend to a Flask backend that serves the homepage and provides JSON API routes. The lab covers handling GET and POST requests and passing the provided backend tests.</p>
-        <div class="project-tags" aria-label="Technologies and concepts used">
-          <span>Flask</span>
-          <span>Python</span>
-          <span>JSON API</span>
-          <span>GET &amp; POST</span>
-          <span>Static frontend</span>
-        </div>
-        <a class="project-link project-repo-placeholder" href="https://github.com/fredricknyamweya-del/course-8-module-6-connect-client-server-lab#lab-building-a-front-to-back-event-catalog" target="_blank" rel="noopener noreferrer" aria-label="View Building a Front-to-Back Event Catalog lab on GitHub (opens in a new tab)">View lab on GitHub ↗</a>
-      </div>
-      <p class="language-note reveal">Languages and frameworks used in these full-stack projects:</p>
-      <div class="language-icons" aria-label="Languages, frameworks, and tools used in this portfolio">
-        <div class="language-track">
-          <div class="language-track-group">
-            <div class="language-card reveal reveal--scale">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript logo">
-              <span>JavaScript</span>
-            </div>
-            <div class="language-card reveal reveal--scale">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5 logo">
-              <span>HTML5</span>
-            </div>
-            <div class="language-card reveal reveal--scale">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3 logo">
-              <span>CSS3</span>
-            </div>
-            <div class="language-card reveal reveal--scale">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap logo">
-              <span>Bootstrap</span>
-            </div>
-            <div class="language-card reveal reveal--scale">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS logo">
-              <span>Tailwind CSS</span>
-            </div>
-            <div class="language-card reveal reveal--scale">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React logo">
-              <span>React</span>
-            </div>
-            <div class="language-card reveal reveal--scale">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="Next.js logo">
-              <span>Next.js</span>
-            </div>
-            <div class="language-card reveal reveal--scale">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python logo">
-              <span>Python</span>
-            </div>
-            <div class="language-card reveal reveal--scale">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" alt="Flask logo">
-              <span>Flask</span>
-            </div>
-            <div class="language-card reveal reveal--scale">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL logo">
-              <span>PostgreSQL</span>
-            </div>
-            <div class="language-card reveal reveal--scale">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git logo">
-              <span>Git</span>
-            </div>
-            <div class="language-card reveal reveal--scale">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma logo">
-              <span>Figma</span>
-            </div>
+
+      <article class="pf-featured" data-category="client">
+        <div class="pf-thumb pf-thumb--placeholder" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="pf-body">
+          <span class="pf-badge">Client project</span>
+          <h3 class="pf-h3">Gosrani Inventory Tracker</h3>
+          <p class="pf-client">Built for Gosrani Wholesalers Ltd, Eldoret, Kenya</p>
+          <p class="pf-lead">A web-based inventory system replacing a manual stock spreadsheet with a controlled, auditable record of stock movements. Managers can ask plain-language questions about live inventory data through its read-only AI assistant.</p>
+          <ul class="pf-points">
+            <li>Records dated stock movements from an approved catalogue and flags unusual entries before saving.</li>
+            <li>Uses staff and admin roles, with locked staff entries and admin controls for records, catalogue, and users.</li>
+            <li>Maintains an audit trail and supports stock counts in bales, loose pieces, and kilograms.</li>
+          </ul>
+          <div class="pf-chips"><span>React</span><span>Flask</span><span>Python</span><span>PostgreSQL</span></div>
+          <div class="pf-actions">
+            <a class="pf-btn" href="https://gosinventorytracker.onrender.com" target="_blank" rel="noopener noreferrer">Visit live site ↗</a>
+            <a class="pf-link" href="https://github.com/fredricknyamweya-del/gosrani-inventory-tracker" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
           </div>
         </div>
+      </article>
+
+      <div class="pf-grid">
+        <article class="pf-card" data-category="group">
+          <div class="pf-thumb pf-thumb--placeholder" aria-hidden="true"><i></i><i></i><i></i></div>
+          <span class="pf-badge">Group project</span>
+          <h3 class="pf-h3">FleetPesa</h3>
+          <p class="pf-desc">Fleet remittance and vehicle management for owners of boda bodas and matatus, with driver remittances, maintenance alerts, and shortfall tracking. I led QA and project workflow, and contributed to login and shortfall details.</p>
+          <div class="pf-chips"><span>React</span><span>Flask</span><span>PostgreSQL</span></div>
+          <div class="pf-actions">
+            <a class="pf-btn" href="https://fleet-pesa-sf8v.onrender.com/" target="_blank" rel="noopener noreferrer">Visit live site ↗</a>
+            <a class="pf-link" href="https://github.com/fredricknyamweya-del/Fleet-Pesa" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          </div>
+        </article>
+        <article class="pf-card" data-category="api">
+          <span class="pf-badge">Bootcamp lab</span>
+          <h3 class="pf-h3">Inventory Management API</h3>
+          <p class="pf-desc">Flask REST API with CRUD endpoints, barcode lookup through OpenFoodFacts, a CLI client, and automated tests. Inventory data is held in memory.</p>
+          <div class="pf-chips"><span>Python</span><span>Flask</span><span>REST API</span><span>OpenFoodFacts</span></div>
+          <div class="pf-actions">
+            <a class="pf-btn" href="https://github.com/fredricknyamweya-del/phase-5-flask-summative-assessment1" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+          </div>
+        </article>
+        <article class="pf-card" data-category="api">
+          <span class="pf-badge">Bootcamp lab</span>
+          <h3 class="pf-h3">Expense Tracker API</h3>
+          <p class="pf-desc">JWT-authenticated REST API with signup, login, and paginated expense CRUD. Users can access only their own data.</p>
+          <div class="pf-chips"><span>Flask</span><span>SQLAlchemy</span><span>JWT</span><span>SQLite</span></div>
+          <div class="pf-actions">
+            <a class="pf-btn" href="https://github.com/fredricknyamweya-del/flask-c10-summative-lab-sessions-and-jwt-clients" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+          </div>
+        </article>
       </div>
-      <div class="portfolio-summary">
-        <p>These Projects are full-stack and showcase my mastery in software engineering as a junior full-stack software engineer.</p>
-      </div>
+
+      <details class="pf-more">
+        <summary>More projects</summary>
+        <div class="pf-rows">
+          <div class="pf-row" data-category="client">
+            <div><b class="pf-row-title">Habibi Infinity Imports: Storefront</b><small class="pf-row-sub">Luxury import and resale storefront for Kenya and Tanzania; currently in development.</small></div>
+            <div class="pf-row-links"><a class="pf-link" href="https://habibiinfinityimports.onrender.com" target="_blank" rel="noopener noreferrer">Live site ↗</a><a class="pf-link" href="https://github.com/fredricknyamweya-del/Habibi-Infinity-Imports#habibi-infinity-imports-storefront" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+          </div>
+          <div class="pf-row" data-category="client">
+            <div><b class="pf-row-title">Kenchi-Breeders website</b><small class="pf-row-sub">Kitale chicken business catalogue with product catalogues, pickup locations, and WhatsApp chat.</small></div>
+            <div class="pf-row-links"><a class="pf-link" href="https://kenchi-breeders.onrender.com/" target="_blank" rel="noopener noreferrer">Live site ↗</a><a class="pf-link" href="https://github.com/fredricknyamweya-del/kenchi-breeders" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+          </div>
+          <div class="pf-row" data-category="api">
+            <div><b class="pf-row-title">Workout Tracker API</b><small class="pf-row-sub">REST API for tracking workouts, built with Flask, SQLAlchemy, and Marshmallow.</small></div>
+            <div class="pf-row-links"><a class="pf-link" href="https://github.com/fredricknyamweya-del/workout-tracker-api" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+          </div>
+          <div class="pf-row" data-category="group">
+            <div><b class="pf-row-title">Logistics Shipment Tracking Schema</b><small class="pf-row-sub">Redesigned an 11-table relational schema; contributed the Payments table and Shipment-to-Package relationship.</small></div>
+            <div class="pf-row-links"><a class="pf-link" href="https://github.com/fredricknyamweya-del/Tomashi-Logistics-/tree/main" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+          </div>
+          <div class="pf-row" data-category="api">
+            <div><b class="pf-row-title">Building a Front-to-Back Event Catalog</b><small class="pf-row-sub">Connected a static event catalogue to a Flask backend serving pages and JSON API routes.</small></div>
+            <div class="pf-row-links"><a class="pf-link" href="https://github.com/fredricknyamweya-del/course-8-module-6-connect-client-server-lab#lab-building-a-front-to-back-event-catalog" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+          </div>
+          <div class="pf-row" data-category="api">
+            <div><b class="pf-row-title">TaskMate CLI – Project Management Tool</b><small class="pf-row-sub">Python command-line app for managing projects, tasks, and assignments with JSON persistence.</small></div>
+            <div class="pf-row-links"><a class="pf-link" href="https://github.com/fredricknyamweya-del/phase-4-python-summative-lab2" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+          </div>
+        </div>
+      </details>
     </section>
 
     <section class="section timeline-section" id="timeline">

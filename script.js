@@ -12,6 +12,16 @@ const contactForm = document.getElementById('contactForm');
 const contactFeedback = document.getElementById('contactFeedback');
 const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
+const portfolioTabs = document.querySelectorAll('.pf-tab');
+const portfolioItems = document.querySelectorAll('.pf-featured, .pf-card');
+portfolioTabs.forEach(tab => tab.addEventListener('click', () => {
+  portfolioTabs.forEach(item => item.setAttribute('aria-pressed', String(item === tab)));
+  const filter = tab.dataset.filter;
+  portfolioItems.forEach(item => {
+    item.hidden = !(filter === 'all' || item.dataset.category === filter);
+  });
+}));
+
 function setTheme(theme) {
   const isDark = theme === 'dark';
   document.documentElement.dataset.theme = isDark ? 'dark' : 'light';
