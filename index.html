@@ -351,23 +351,56 @@
     </section>
 
     <section class="section contact-section" id="contact">
-      <div class="contact-shell">
-        <div class="contact-intro reveal">
+      <div class="contact-shell reveal">
+        <div class="contact-intro">
           <p class="section-eyebrow">// Contact</p>
           <p class="eyebrow">Let's Connect</p>
-          <rise-text as="h2" class="reveal" text="Ready to build something memorable?"></rise-text>
-          <p>Share a few details about your idea and I'll get back to you with a thoughtful response.</p>
+          <rise-text as="h2" text="Ready to build something memorable?"></rise-text>
+          <p class="contact-lede">Share a few details about your idea and I'll get back to you with a thoughtful response.</p>
+
+          <div class="contact-meta" aria-label="Contact details">
+            <div class="contact-meta-item">
+              <span>Availability</span>
+              <strong>Open to opportunities</strong>
+            </div>
+            <div class="contact-meta-item">
+              <span>Location</span>
+              <strong>Eldoret, Kenya</strong>
+            </div>
+            <a class="contact-meta-item contact-link" href="https://www.linkedin.com/in/fredrick-nyamweya-22b5963b3" target="_blank" rel="noopener noreferrer">
+              <span>Professional network</span>
+              <strong>LinkedIn ↗</strong>
+            </a>
+          </div>
         </div>
-        <div class="forms-panel reveal">
+
+        <div class="forms-panel">
+          <div class="form-header">
+            <div>
+              <span>Project inquiry</span>
+              <h3>Tell me about it</h3>
+            </div>
+            <span class="form-status" aria-label="Messages are currently accepted">Available</span>
+          </div>
           <form id="contactForm" action="https://formspree.io/f/xgobejrb" method="POST" novalidate>
-            <label for="nameInput">Name</label>
-            <input class="form-input" id="nameInput" type="text" name="name" placeholder="Your name" required>
-            <label for="emailInput">Email</label>
-            <input class="form-input" id="emailInput" type="email" name="email" placeholder="Your email" required>
-            <label for="messageInput">Message</label>
-            <textarea class="form-input form-textarea" id="messageInput" name="message" rows="5" placeholder="Tell me about your project" required></textarea>
-            <button class="button primary contact-submit" type="submit">Send Message</button>
-            <p class="form-feedback" id="contactFeedback" aria-live="polite"></p>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="nameInput">Name</label>
+                <input class="form-input" id="nameInput" type="text" name="name" placeholder="Your name" required>
+              </div>
+              <div class="form-field">
+                <label for="emailInput">Email</label>
+                <input class="form-input" id="emailInput" type="email" name="email" placeholder="Your email" required>
+              </div>
+            </div>
+            <div class="form-field">
+              <label for="messageInput">Message</label>
+              <textarea class="form-input form-textarea" id="messageInput" name="message" rows="5" placeholder="Tell me about your project" required></textarea>
+            </div>
+            <div class="form-actions">
+              <button class="button primary contact-submit" type="submit">Send Message</button>
+              <p class="form-feedback" id="contactFeedback" aria-live="polite"></p>
+            </div>
           </form>
         </div>
       </div>
