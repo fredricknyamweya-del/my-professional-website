@@ -1768,7 +1768,7 @@ body.intro-splash-open {
     inset: 0;
     height: 100%;
     aspect-ratio: auto;
-    width: min(100%, 420px);
+    width: 100%;
     margin: 0;
     -webkit-mask-image: linear-gradient(to bottom, #000 40%, transparent 75%);
     mask-image: linear-gradient(to bottom, #000 40%, transparent 75%);
