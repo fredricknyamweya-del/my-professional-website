@@ -168,6 +168,23 @@ contactForm.addEventListener('submit', handleFormSubmit);
 const observerCounters = new IntersectionObserver(animateCounters, { threshold: 0.5 });
 counterElements.forEach(counter => observerCounters.observe(counter));
 
+const aboutSkills = document.querySelector('.about-skills');
+if (aboutSkills) {
+  if (prefersReducedMotion.matches || !('IntersectionObserver' in window)) {
+    aboutSkills.classList.add('is-visible');
+  } else {
+    const aboutSkillsObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add('is-visible');
+        observer.unobserve(entry.target);
+      });
+    }, { threshold: 0.25 });
+
+    aboutSkillsObserver.observe(aboutSkills);
+  }
+}
+
 const revealElements = [...document.querySelectorAll('.reveal')];
 const staggerGroups = [
   '.hero-panel > .reveal',
