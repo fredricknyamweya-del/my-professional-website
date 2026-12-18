@@ -1632,19 +1632,27 @@ body.intro-splash-open {
 @media (max-width: 860px) {
 .hero.section {
     --hero-photo-opacity: 0.3;
+    width: 100%;
+    max-width: 100%;
     min-height: 0;
+    margin: 0;
     padding: 40px 20px 28px;
   }
 
   .hero-photo {
-    right: 0;
-    left: 0;
-    width: 100%;
+    position: absolute;
+    inset: 0;
+    width: auto;
     height: auto;
-    aspect-ratio: 668 / 945;
-    background: url("assets/images/seated-photo.jpg") no-repeat center top / 100% 100%;
+    aspect-ratio: auto;
+    background: url("assets/images/seated-photo.jpg") no-repeat center top / cover;
     -webkit-mask-image: linear-gradient(180deg, #000 60%, transparent 100%);
     mask-image: linear-gradient(180deg, #000 60%, transparent 100%);
+  }
+
+  .hero.section > .inner {
+    width: 100%;
+    max-width: 100%;
   }
 
   .about.section {
