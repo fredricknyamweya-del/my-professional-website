@@ -563,7 +563,7 @@ h3 {
   line-height: 1.4;
 }
 
-@media (min-width: 861px) and (max-width: 1000px) {
+@media (min-width: 481px) and (max-width: 1000px) {
   .hero {
     grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
   }
